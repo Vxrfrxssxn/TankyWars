@@ -1,0 +1,67 @@
+# ───────────────────────────────────────────────────────────────────────────
+# Git LFS + Unity merge config for Jungle Tank Wars
+#
+# Large binary asset types are stored via Git LFS so the repo stays small and
+# fast. Unity text assets (scenes, prefabs, etc.) are kept as text and routed
+# to Unity's Smart Merge tool (UnityYAMLMerge) to reduce merge pain.
+#
+# After cloning, each collaborator runs ./setup-unity-merge.sh once so git knows
+# how to call UnityYAMLMerge for *.unity / *.prefab conflicts.
+# ───────────────────────────────────────────────────────────────────────────
+
+# Auto-detect text files and normalise line endings.
+* text=auto
+
+# ─── Unity YAML assets: treat as mergeable text, use Smart Merge ──────────────
+*.unity         merge=unityyamlmerge eol=lf
+*.prefab        merge=unityyamlmerge eol=lf
+*.asset         merge=unityyamlmerge eol=lf
+*.meta          merge=unityyamlmerge eol=lf
+*.controller    merge=unityyamlmerge eol=lf
+*.anim          merge=unityyamlmerge eol=lf
+*.mat           merge=unityyamlmerge eol=lf
+*.physicMaterial merge=unityyamlmerge eol=lf
+
+# ─── 3D models ───────────────────────────────────────────────────────────────
+*.fbx   filter=lfs diff=lfs merge=lfs -text
+*.FBX   filter=lfs diff=lfs merge=lfs -text
+*.obj   filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.dae   filter=lfs diff=lfs merge=lfs -text
+*.3ds   filter=lfs diff=lfs merge=lfs -text
+
+# ─── Textures / images ───────────────────────────────────────────────────────
+*.png   filter=lfs diff=lfs merge=lfs -text
+*.jpg   filter=lfs diff=lfs merge=lfs -text
+*.jpeg  filter=lfs diff=lfs merge=lfs -text
+*.tga   filter=lfs diff=lfs merge=lfs -text
+*.tif   filter=lfs diff=lfs merge=lfs -text
+*.tiff  filter=lfs diff=lfs merge=lfs -text
+*.psd   filter=lfs diff=lfs merge=lfs -text
+*.exr   filter=lfs diff=lfs merge=lfs -text
+*.hdr   filter=lfs diff=lfs merge=lfs -text
+*.gif   filter=lfs diff=lfs merge=lfs -text
+*.bmp   filter=lfs diff=lfs merge=lfs -text
+
+# ─── Audio ───────────────────────────────────────────────────────────────────
+*.wav   filter=lfs diff=lfs merge=lfs -text
+*.mp3   filter=lfs diff=lfs merge=lfs -text
+*.ogg   filter=lfs diff=lfs merge=lfs -text
+*.aif   filter=lfs diff=lfs merge=lfs -text
+*.aiff  filter=lfs diff=lfs merge=lfs -text
+
+# ─── Video ───────────────────────────────────────────────────────────────────
+*.mp4   filter=lfs diff=lfs merge=lfs -text
+*.mov   filter=lfs diff=lfs merge=lfs -text
+
+# ─── Fonts ───────────────────────────────────────────────────────────────────
+*.ttf   filter=lfs diff=lfs merge=lfs -text
+*.otf   filter=lfs diff=lfs merge=lfs -text
+
+# ─── Misc binaries / archives ────────────────────────────────────────────────
+*.unitypackage filter=lfs diff=lfs merge=lfs -text
+*.dll   filter=lfs diff=lfs merge=lfs -text
+*.so    filter=lfs diff=lfs merge=lfs -text
+*.zip   filter=lfs diff=lfs merge=lfs -text
+*.7z    filter=lfs diff=lfs merge=lfs -text
+*.rar   filter=lfs diff=lfs merge=lfs -text
