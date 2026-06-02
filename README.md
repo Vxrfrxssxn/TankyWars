@@ -33,7 +33,7 @@ cd JungleTankWars
 > ⚠️ **Unity version:** agree on ONE Unity version and both use the exact same one (check it in
 > Unity Hub). Mismatched versions cause noisy, avoidable diffs. Record the agreed version here:
 >
-> **Unity version: `<fill in once chosen>`**
+> **Unity version: `6000.0.76f1` (LTS)** — both Viktor (macOS/Apple Silicon) and Andreas (Windows) must use this exact version.
 
 ### Required Unity project settings
 When the Unity project is created (or first opened), confirm these under
