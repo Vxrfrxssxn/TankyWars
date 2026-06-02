@@ -10,6 +10,11 @@ own work.
 - **Viktor** ([@1mp3ctz](https://github.com/1mp3ctz)) — lead
 - **Andreas**
 
+## 📖 Start here
+- **Working on this repo (humans or AI agents)?** Read **[AGENTS.md](AGENTS.md)** — setup, rules,
+  workflow, and where to start. (Claude Code auto-reads [CLAUDE.md](CLAUDE.md).)
+- **Game vision & scope:** **[docs/GAME_DESIGN.md](docs/GAME_DESIGN.md)**.
+
 ---
 
 ## First-time setup (do this once, both of you)
