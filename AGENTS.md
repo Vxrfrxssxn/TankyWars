@@ -13,7 +13,7 @@ Full vision, gameplay pillars, and scope: see **[docs/GAME_DESIGN.md](docs/GAME_
 
 ## 2. Team
 - **Viktor** (GitHub [@1mp3ctz](https://github.com/1mp3ctz)) — lead, works on **macOS (Apple Silicon)**.
-- **Andreas** — works on **Windows**.
+- **Andreas** ([@Vxrfrxssxn](https://github.com/Vxrfrxssxn)) — works on **Windows**.
 - Two people, mixed OS. Everything below assumes that.
 
 ## 3. Tech stack (do not change without team agreement)

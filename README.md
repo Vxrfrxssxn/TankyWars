@@ -8,7 +8,7 @@ own work.
 
 ## Team
 - **Viktor** ([@1mp3ctz](https://github.com/1mp3ctz)) — lead
-- **Andreas**
+- **Andreas** ([@Vxrfrxssxn](https://github.com/Vxrfrxssxn)) — works on Windows
 
 ## 📖 Start here
 - **Working on this repo (humans or AI agents)?** Read **[AGENTS.md](AGENTS.md)** — setup, rules,
