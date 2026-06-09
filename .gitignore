@@ -66,3 +66,4 @@ crashlytics-build.properties
 .vscode/
 *.swp
 Thumbs.db
+desktop.ini
