@@ -1,0 +1,22 @@
+PanzerIV — third-party 3D tank model
+=====================================
+
+- Where downloaded   : https://isolatedsoulstudio.itch.io/lowpoly-tank-pack-01
+- Author / creator    : IsolatedSoulStudio
+- Pack                : "Lowpoly Tank Pack 01" (name-your-own-price; Panzer IV is the FREE sample)
+- License             : NONE explicitly stated on the page or in the download.
+- Attribution         : Not formally required, but CREDIT GIVEN in ~/TankyWars/CREDITS.md (good practice).
+- Committable to repo : YES for our case — private, non-commercial school repo, and Unity needs the
+                        model committed or prefab references break for the other teammate. Committed via
+                        Git LFS (.fbx).  ⚠️ If the repo ever goes public or commercial, revisit / pay /
+                        contact the author first.
+
+Contents
+- PanzerIV_Body  (.fbx + .dae)   <- the hull
+- PanzerIV_Turret(.fbx + .dae)   <- rotates independently (mouse aim)
+- PanzerIV_Barrel(.fbx + .dae)   <- attaches to the turret
+- Textures/MainTexture.png
+- PanzerIV_original.zip           <- pristine download, kept for re-import
+
+Note: the model is split into Body / Turret / Barrel — ideal for the independently-aiming
+turret mechanic. In Unity, parent Turret under Body, and Barrel under Turret. Use the .fbx files.
