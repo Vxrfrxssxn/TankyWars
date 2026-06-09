@@ -1,18 +1,20 @@
-# Jungle Tank Wars — Game Design
+# Tanky Wars — Game Design
 
 > Source of truth for the game vision and scope. Mirrors the Linear project overview so it's
 > available in-repo (e.g. for AI agents without Linear access). Keep this updated as design firms up.
 
 ## Vision
 
-A 3D, mission-based tank-combat game set in a jungle — a self-built homage to the
+A 3D, mission-based tank-combat game set on a battlefield — a self-built homage to the
 classic mission-based tank shooter genre (*Desert Thunder* is **inspiration and
 reference only**). You drive a tank, aim an independently-rotating turret, destroy
 enemy tanks and targets, and complete mission objectives across a handful of short
 levels.
 
-**This is a school project. Every line of code and every art asset is our own.**
-No asset-store gameplay, no copied art.
+**This is a school project — a programming course, so the gameplay code is our own.**
+Third-party **assets** (Asset Store, CC0/CC-BY models, maps, audio, VFX) are allowed
+when the license permits it and the source is credited in [CREDITS.md](../CREDITS.md).
+No unlicensed or uncredited copying.
 
 We are two beginners (Unity Learn Junior Programmer Pathway, ~Unit 4). The design
 is deliberately small so we actually finish. We optimize for *learning* and
@@ -64,12 +66,12 @@ Spawn in level → read objective → drive + aim + shoot, avoid damage
 - **Win:** objective complete → win panel → next mission or menu.
 - **Lose:** player health ≤ 0 → lose panel → retry.
 
-## The jungle setting
+## The setting
 
 Low-poly greenery: gentle terrain, blocky trees, rocks, and a few structures (huts,
-depot, sandbags) used as cover. The jungle is *visual flavor and cover*, not a
+depot, sandbags) used as cover. The setting is *visual flavor and cover*, not a
 physics playground. **All gameplay is built and validated in greybox (primitives)
-first**; the jungle look arrives only in the art phase. Art never blocks gameplay.
+first**; the environment art arrives only in the art phase. Art never blocks gameplay.
 
 ## The vertical slice (first playable milestone)
 
@@ -167,7 +169,7 @@ a separate scene that rarely changes. Two people almost never touch the same
   (Apple Silicon).
 - **Input (MVP):** old Input Manager (already known, fewer new concepts). Revisit
   only if we hit a wall.
-- **Source control:** Git + Git LFS (`github.com/1mp3ctz/JungleTankWars`, private).
+- **Source control:** Git + Git LFS (`github.com/1mp3ctz/TankyWars`, private).
 - **Packages:** keep minimal — TextMeshPro (HUD) ships with Unity; no NavMesh
   package unless Phase 5 forces it.
 

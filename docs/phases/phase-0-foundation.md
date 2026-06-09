@@ -12,7 +12,7 @@ Get **both** machines building the project identically and write the conventions
 - **Folder structure created in the Unity Editor** (so `.meta` files generate): `Assets/Scripts/`, `Assets/Prefabs/`, `Assets/Scenes/`, `Assets/Materials/`, `Assets/Art/`, `Assets/Missions/`.
 - **Scenes scaffolded:** `Bootstrap`, `Persistent`, and a throwaway `Sandbox` scene for experiments (so nobody prototypes in a real level scene).
 - **Docs committed:** `README.md`, `docs/GAME_DESIGN.md`, `AGENTS.md`, `CLAUDE.md` reflecting this plan.
-- **Coding standards agreed** (see `AGENTS.md` §11): one MonoBehaviour per file, PascalCase types/methods, `[SerializeField] private` for inspector tunables, `namespace JungleTankWars`, no magic numbers.
+- **Coding standards agreed** (see `AGENTS.md` §11): one MonoBehaviour per file, PascalCase types/methods, `[SerializeField] private` for inspector tunables, `namespace TankyWars`, no magic numbers.
 
 ## Definition of done
 - Both Viktor and Andreas clone, open in Unity, and **enter Play mode with zero console errors**.

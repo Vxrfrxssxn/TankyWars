@@ -1,11 +1,11 @@
-# Jungle Tank Wars — Architecture & Phased Delivery Plan
+# Tanky Wars — Architecture & Phased Delivery Plan
 
-> A 3D, mission-based **tank-combat game** built from scratch in **Unity** for school. You drive a tank with **tank-style hull controls**, aim an **independently-rotating turret**, fire **physical shells**, and clear **mission objectives** in a jungle setting. A self-built homage to the classic mission-based tank shooter *Desert Thunder* — *inspiration only*. Architected from day one so two beginners on two operating systems can build it **without drowning in Unity scene-merge conflicts**, by building the smallest fun thing first (greybox vertical slice) and layering content and art on top.
+> A 3D, mission-based **tank-combat game** built from scratch in **Unity** for school. You drive a tank with **tank-style hull controls**, aim an **independently-rotating turret**, fire **physical shells**, and clear **mission objectives** on a battlefield. A self-built homage to the classic mission-based tank shooter *Desert Thunder* — *inspiration only*. Architected from day one so two beginners on two operating systems can build it **without drowning in Unity scene-merge conflicts**, by building the smallest fun thing first (greybox vertical slice) and layering content and art on top.
 
 **Status:** Planning. No gameplay code yet.
 **Team:** Viktor ([@1mp3ctz](https://github.com/1mp3ctz), lead, macOS / Apple Silicon) · Andreas ([@Vxrfrxssxn](https://github.com/Vxrfrxssxn), Windows)
 **Unity (LOCKED):** `6000.0.76f1` (LTS) · **Render pipeline:** URP · **Skill level:** Unity Junior Programmer Pathway ~Unit 4
-**Tracking:** Linear — team *Unity Ficker*, project *Jungle Tank Wars*
+**Tracking:** Linear — team *Unity Ficker*, project *Tanky Wars*
 
 This README is the **Epic** — the whole plan in one place. Each phase also lives as a standalone doc in [`docs/phases/`](docs/phases/). Game vision/scope: [`docs/GAME_DESIGN.md`](docs/GAME_DESIGN.md). Contributor + AI-agent rules: [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md).
 
@@ -104,9 +104,9 @@ Read it top-to-bottom: input drives the tank, the gun spawns a shell, the shell 
 ### 2.2 Project / scene layout (the collaboration decision, concretely)
 
 ```
-JungleTankWars/
+TankyWars/
 ├── Assets/
-│   ├── Scripts/        # C# — one responsibility per file, namespace JungleTankWars
+│   ├── Scripts/        # C# — one responsibility per file, namespace TankyWars
 │   ├── Prefabs/        # tanks, projectiles, props, spawn markers — EDIT THESE, not scenes
 │   ├── Scenes/
 │   │   ├── Bootstrap.unity     # loads Persistent + a level. Tiny.
@@ -185,7 +185,7 @@ Build → verify in-editor → only then start the next. Effort is **calendar ti
 | [P3](docs/phases/phase-3-health-enemy-ai.md) | Health/Damage + One Enemy with Simple AI | **C# events/delegates**, hand-rolled state machine | Viktor (Health), Andreas (AI) | ~1.5–2 wk |
 | [P4](docs/phases/phase-4-vertical-slice.md) | **VERTICAL SLICE** (level, objective, win/lose, HUD) | Additive scene loading, event-driven UI | Paired | ~1.5–2 wk |
 | [P5](docs/phases/phase-5-missions.md) | Content: 2–3 Missions + Mission System | **ScriptableObjects** | Andreas (L2), Viktor (L3 + data) | ~1.5–2 wk |
-| [P6](docs/phases/phase-6-art-audio.md) | Art Pass: Low-Poly Jungle + Tank + Audio | Blender low-poly basics, materials, particles, `AudioSource` | Art lead + bug-fixer | ~1–2 wk (time-boxed) |
+| [P6](docs/phases/phase-6-art-audio.md) | Art Pass: Low-Poly Environment + Tank + Audio | Blender low-poly basics, materials, particles, `AudioSource` | Art lead + bug-fixer | ~1–2 wk (time-boxed) |
 | [P7](docs/phases/phase-7-build-ship.md) | Build, Cross-Platform Test & Package | Unity build settings, platform gotchas | Each on own OS | ~0.5–1 wk |
 
 **Total realistic timeline:** ~9–13 weeks part-time. **Cut order under deadline pressure:** drop the 3rd mission (ship 2) → shrink Phase 6 to "nice materials on greybox." **Never cut Phase 4.**
@@ -204,7 +204,7 @@ Build → verify in-editor → only then start the next. Effort is **calendar ti
 
 **Phase 5 — Content: Missions + Mission System.** Two more levels and a clean, data-driven way to define missions. Deliverables: `Level_02`, `Level_03` (one each); the second objective type ("destroy the depot"); `MissionData` ScriptableObjects driving `MissionManager`; level-to-level progression. **Done:** play mission 1 → 2 → 3 with different objectives/layouts; missions are data assets, not hardcoded. **Teaches:** ScriptableObjects — a data container you create and edit in the Inspector like a config file; the one advanced concept that directly pays for itself in collaboration.
 
-**Phase 6 — Art Pass (time-boxed).** Replace greybox with self-made low-poly art; light audio/VFX. Deliverables: low-poly tank model(s), a 3–5 item jungle prop kit, materials, optional muzzle/explosion particles, a few sounds. **Done:** levels look like a jungle, not grey boxes, while playing identically. **Hard rule:** art is time-boxed (~1.5 wk); "greybox with nice materials" is an acceptable ship state; **art never blocks gameplay** (gameplay was done in Phase 4). **Teaches:** basic Blender low-poly + Unity materials; optionally particles and `AudioSource`.
+**Phase 6 — Art Pass (time-boxed).** Replace greybox with self-made low-poly art; light audio/VFX. Deliverables: low-poly tank model(s), a 3–5 item prop kit, materials, optional muzzle/explosion particles, a few sounds. **Done:** levels look like a real place, not grey boxes, while playing identically. **Hard rule:** art is time-boxed (~1.5 wk); "greybox with nice materials" is an acceptable ship state; **art never blocks gameplay** (gameplay was done in Phase 4). **Teaches:** basic Blender low-poly + Unity materials; optionally particles and `AudioSource`.
 
 **Phase 7 — Build, Cross-Platform Test & Package.** Working builds on Windows and macOS; submission package. Deliverables: Windows build (Andreas), macOS Apple Silicon build (Viktor), short run instructions, a gameplay capture, a tagged release. **Done:** both builds launch and play start-to-finish on the target OS with no console errors; submission packaged. **Teaches:** Unity build settings; per-platform gotchas.
 

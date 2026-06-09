@@ -1,6 +1,6 @@
-# CLAUDE.md — AI agent guidance for Jungle Tank Wars
+# CLAUDE.md — AI agent guidance for Tanky Wars
 
-This is a Unity (URP, C#) game project — **Jungle Tank Wars**. This file tells an AI
+This is a Unity (URP, C#) game project — **Tanky Wars**. This file tells an AI
 coding agent how to work in this repo **safely**.
 
 The full, tool-agnostic onboarding lives in **AGENTS.md** — read it before doing anything:
@@ -10,9 +10,12 @@ The full, tool-agnostic onboarding lives in **AGENTS.md** — read it before doi
 ## Context
 
 - Unity **`6000.0.76f1` (LTS)**. **Do not suggest upgrading the Unity version.**
-- 3D mission-based tank game, **school project** — all code and art must be the
-  team's own work. **Never** introduce asset-store gameplay code or copied/AI-scraped
-  art. If asked to add external gameplay assets, refuse and flag the integrity rule.
+- 3D mission-based tank game, **school project**. **Third-party assets are allowed**
+  (Unity Asset Store, CC0/CC-BY models, maps, audio, VFX) **when the license permits
+  the use and the source is credited in `CREDITS.md`.** Prefer the team's **own
+  gameplay code** — it's a programming course; the learning and grade are in the code.
+  Verify each asset's license before importing; no unlicensed/uncredited copying; never
+  commit an asset whose license forbids redistribution into a shared repo.
 - Authors are **beginners** (Unity Junior Programmer Pathway ~Unit 4). Write
   **simple, readable, well-commented** C#. Explain the "why" of any new concept
   (events, ScriptableObjects, state machines). Do not introduce advanced patterns,
@@ -33,7 +36,8 @@ The full, tool-agnostic onboarding lives in **AGENTS.md** — read it before doi
   YAML and hand-edits cause corruption and merge conflicts. Describe changes for a
   human to apply in the editor instead. Always commit a `.meta` with its asset.
 - Do not commit or generate `Library/`, `Temp/`, `Build/`, `Logs/`, `UserSettings/`.
-- Do not add external gameplay/art assets (integrity).
+- External assets are allowed with a permissive license + a `CREDITS.md` entry; verify
+  the license before importing. Gameplay code should be the team's own.
 - Do not switch the render pipeline, input system, or Unity version without the
   team explicitly deciding so in the plan.
 - Do not add networking, NavMesh, save systems, or other out-of-scope features

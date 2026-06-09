@@ -6,11 +6,17 @@
 
 ## 1. What this project is
 
-**Jungle Tank Wars** — a 3D mission-based tank-combat game built in **Unity** for
-school. A jungle-set, **built-from-scratch** homage to the classic mission-based
-tank shooter *Desert Thunder* (that game is *inspiration only* — we write all our
-own code, art, levels, and systems). **School integrity: no asset-store gameplay,
-no copied art.**
+**Tanky Wars** — a 3D mission-based tank-combat game built in **Unity** for
+school. A from-scratch homage to the classic mission-based tank shooter *Desert
+Thunder* (that game is *inspiration only*).
+
+**Asset policy:** third-party **assets** (Unity Asset Store, CC0/CC-BY models, maps,
+audio, VFX, etc.) **are allowed** — provided the license permits the use and **every
+source is credited in [CREDITS.md](CREDITS.md)**. Prefer writing our **own gameplay
+code**: this is a programming course, so the learning and the grade are in the code.
+No unlicensed or uncredited copying — check each asset's license before importing,
+and never commit an asset whose license forbids redistribution into a shared repo
+(many paid/Asset Store items — import those per-account instead).
 
 Full vision, gameplay, and scope: see **[docs/GAME_DESIGN.md](docs/GAME_DESIGN.md)**.
 
@@ -30,9 +36,9 @@ two per phase, and explain the "why."
 - **Render pipeline:** Universal Render Pipeline (URP).
 - **Language:** C#.
 - **Input (MVP):** old Input Manager (already known; the new Input System is out of scope for now).
-- **Version control:** Git + **Git LFS** (binaries), at `https://github.com/1mp3ctz/JungleTankWars` (private).
+- **Version control:** Git + **Git LFS** (binaries), at `https://github.com/1mp3ctz/TankyWars` (private).
 - **Target platform:** PC standalone (Windows build for submission; macOS Apple Silicon also builds).
-- **Project tracking:** Linear — team *Unity Ficker*, project *Jungle Tank Wars*. (Agents won't
+- **Project tracking:** Linear — team *Unity Ficker*, project *Tanky Wars*. (Agents won't
   have Linear access; treat `docs/GAME_DESIGN.md` as the source of truth for scope.)
 
 ## 4. Repo layout
@@ -67,8 +73,8 @@ generated `*.csproj`/`*.sln`/`*.slnx` files — they're gitignored and machine-s
 git lfs install
 
 # 2. Clone
-git clone https://github.com/1mp3ctz/JungleTankWars.git
-cd JungleTankWars
+git clone https://github.com/1mp3ctz/TankyWars.git
+cd TankyWars
 
 # 3. Wire up Unity Smart Merge (run in Git Bash on Windows)
 ./setup-unity-merge.sh
@@ -130,6 +136,10 @@ Example: `feat: tank hull movement with independent turret aim`.
 - ❌ **Never `git push --force`** to `main`. Never commit secrets or personal data.
 - ❌ **Never add out-of-scope features** (multiplayer, NavMesh, save/load) — see
   `docs/GAME_DESIGN.md` non-goals.
+- ⚠️ **Third-party assets:** only import assets whose license permits it; add every
+  source to [CREDITS.md](CREDITS.md). Never commit an asset whose license forbids
+  redistribution into a shared repo (most paid/Asset Store items — each teammate
+  imports those via their own Unity account). Gameplay **code** should be our own.
 - ⚠️ **Cross-platform hygiene:** don't create two files differing only in case
   (`Tank.png` vs `tank.png`); avoid Windows-illegal characters (`: ? * < > |`);
   never hardcode file paths (use `Path.Combine`); match asset filename casing exactly.
@@ -160,7 +170,7 @@ Build phases in order (build → verify in-editor → next). Full phase plan in
 - Damage via direct `Health.TakeDamage(int)`; game-state signals via C# `event`
   (`OnDied`, `OnGameWon`, `OnGameLost`) — subscribe in `OnEnable`, unsubscribe in `OnDisable`.
 - Enemy AI is a hand-rolled `enum`-based state machine (`switch` in `Update`). No NavMesh.
-- Put gameplay code under `Assets/Scripts/`, namespaced (e.g. `namespace JungleTankWars`).
+- Put gameplay code under `Assets/Scripts/`, namespaced (e.g. `namespace TankyWars`).
 - No leftover `Debug.Log` spam in committed code.
 
 ## 12. Definition of done (per change)

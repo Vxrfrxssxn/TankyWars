@@ -1,21 +1,21 @@
-# Phase 6 — Art Pass: Low-Poly Jungle + Tank + Audio (time-boxed)
+# Phase 6 — Art Pass: Low-Poly Environment + Tank + Audio (time-boxed)
 
 **Effort:** ~1–2 weeks, **hard time-boxed** · **Gate to start:** all gameplay done & fun in greybox (Phases 4–5) · **Owner:** whoever is the stronger/more-interested visual person leads; the other keeps fixing gameplay bugs.
 
 ## Goal
-Make the game *look* like a jungle tank game without changing how it *plays*. Replace greybox primitives with self-made low-poly art and add light audio/VFX — **all our own work** (school integrity: no asset-store gameplay/art).
+Make the game *look* like a finished tank game without changing how it *plays*. Replace greybox primitives with self-made or licensed low-poly art and add light audio/VFX — credit any third-party assets in [CREDITS.md](../../CREDITS.md); gameplay code stays our own.
 
 ## Deliverables
 - **Low-poly tank model(s)** — realistically just stretched boxes + cylinders with good materials; a tank does not need to be a sculpt.
-- A **small jungle prop kit (3–5 props max, reused everywhere):** e.g. tree, rock, hut/depot, sandbag/crate. Reuse beats variety.
-- **Materials / flat-color or vertex coloring** to sell the jungle look cheaply.
+- A **small prop kit (3–5 props max, reused everywhere):** e.g. tree, rock, hut/depot, sandbag/crate. Reuse beats variety.
+- **Materials / flat-color or vertex coloring** to sell the look cheaply.
 - *Optional, if time:* simple **muzzle flash + explosion particles**, and a few **sounds** (cannon fire, hit, engine) via `AudioSource`.
 - Models/textures committed via **Git LFS**; keep them small (watch the ~1 GB LFS budget).
 
 ## Definition of done
-- Levels read as a jungle, not grey boxes, while **playing identically** to the greybox build (no gameplay regressions).
+- Levels read as a real place, not grey boxes, while **playing identically** to the greybox build (no gameplay regressions).
 - Frame rate stays fine on Viktor's fanless M3 Air (keep poly counts and texture sizes low).
-- No asset-store or copied art anywhere; everything is ours.
+- Any third-party assets are properly licensed and credited in [CREDITS.md](../../CREDITS.md); gameplay code is ours.
 
 ## New concept(s) taught
 Basic **Blender low-poly modeling** + **Unity materials**. Optional stretch: particle-system basics and `AudioSource`/`AudioClip`.
