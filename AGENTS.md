@@ -89,6 +89,8 @@ Confirm in Unity once open — **Edit → Project Settings → Editor**:
 
 ## 6. Daily workflow (follow this exactly — it prevents merge pain)
 
+> 📋 **Full step-by-step ritual with troubleshooting:** [docs/DAILY_WORKFLOW.md](docs/DAILY_WORKFLOW.md)
+
 1. **`git pull origin main`** before starting any work.
 2. Create a **branch per feature**: `git checkout -b feature/<short-name>`.
 3. Make changes in Unity. **Commit small and often** with clear messages.
