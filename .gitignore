@@ -66,3 +66,7 @@ crashlytics-build.properties
 .vscode/
 *.swp
 Thumbs.db
+
+# Third-party purchased asset (license forbids redistribution) — import separately
+/[Aa]ssets/Tiny Teacup Studio/
+/[Aa]ssets/Tiny Teacup Studio.meta
